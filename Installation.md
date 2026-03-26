@@ -1,6 +1,6 @@
 # Installation
 
-This guide is written for researchers who may be contributing data processing logic, reviewing outputs, or validating results. For researchers who may just want to run the pipeline to convert raw files into TLO resource files, refer to [docker installation section]  
+This guide is written for researchers who may be contributing data processing logic, reviewing outputs, or validating results. For researchers who may just want to run the pipeline to convert raw files into TLO resource files, refer to [[docker installation section]]  
 
 
 # What You Will Need
