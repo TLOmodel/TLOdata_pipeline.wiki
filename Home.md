@@ -1,7 +1,7 @@
 ## Getting started
 
 * [Installation and setup guide|Installation](Installation-and-setup-guide)
-* [[Introduction to PyCharm, Git and GitHub]]
+* [[Introduction to Git and GitHub]]
 
 ## Developer guidance
 
