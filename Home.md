@@ -1,6 +1,6 @@
 ## Getting started
 
-* [Installation and setup guide](Installation-and-setup-guide)
+* [Installation and setup](Installation-and-setup-guide)
 * [[Introduction to Git and GitHub]]
 
 ## Developer guidance
