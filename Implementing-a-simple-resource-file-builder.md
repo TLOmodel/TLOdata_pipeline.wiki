@@ -8,13 +8,13 @@ This guide assumes you have already cloned the repository, created the Python en
 
 Make sure you are working from the latest version of the repository.
 
-go to the repository
+go to the where the repository is located on your machine
 
 ``cd TLOdata_pipeline``
 
-switch to your main branch
+switch to the master branch
 
-``git checkout main``
+``git checkout master``
 
 pull the latest changes
 
