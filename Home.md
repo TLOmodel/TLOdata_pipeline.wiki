@@ -1,14 +1,10 @@
 ## Getting started
 
 * [Installation and setup](Installation-and-setup-guide)
-* [[Introduction to Git and GitHub]]
 
 ## Developer guidance
 
-* [[Checklist for developing a new resource file builder]]
 * [[Implementing a simple resource file builder]]
-* [[Specifying dependencies between resource file builders]]
-* [[Things to do before submitting a pull request for new resource file builder]]
 
 
 ## General help and tips
